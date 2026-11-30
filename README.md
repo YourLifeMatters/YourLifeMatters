@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b1a,100:00ff66&height=220&section=header&text=M&fontSize=70&fontColor=00ff66&animation=fadeIn&fontAlignY=38&desc=Joy%20Baiting%20Programmer%20%7C%20Web%20App%20Security%20%7C%20I%20Suck%20At%20This&descAlignY=58&descSize=18" alt="header" width="100%" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3500&pause=1000&color=00FF66&center=true&vCenter=true&width=680&height=50&lines=YOU+MATTER;YOU'RE+AWESOME;YOU'RE+PERFECT+%E2%9A%A1" alt="Typing SVG" />
-
+<img src="https://www.codewars.com/users/YourLifeMatters/badges/large" alt="activity graph" width="100%" />
 </div>
 
 ---
@@ -46,8 +46,6 @@
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=YourLifeMatters&background=0a0a0f&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YourLifeMatters&bg_color=0a0a0f&color=00ff66&line=00ff66&point=ffffff&area=true&area_color=00ff66&hide_border=true" alt="activity graph" width="100%" />
 
 </div>
 
